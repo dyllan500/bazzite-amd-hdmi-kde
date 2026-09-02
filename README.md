@@ -1,5 +1,34 @@
 # bazzite-amd-hdmi-kde
 
+# REPO IS NOW ARCHIVED
+
+HDMI 2.1 was added to the official stable build of bazzite. This build is no longer relent or will be updated, if you are using this image please switch to bazzite stable now.
+
+## How to Switch Back
+
+First run the bootc command to switch back to bazzite stable, enter the image you want here.
+```
+sudo bootc switch ghcr.io/ublue-os/bazzite-deck:stable
+systemctl reboot
+```
+Next verify the image to install the signed bazzite image
+```
+ujust verify-image 
+systemctl reboot
+```
+Lastly configure your bazzite image to enable hdmi 2.1 for amd
+```
+just configure-amd-hdmi21 enable
+systemctl reboot
+```
+DONE
+
+
+
+
+
+
+
 A carbon copy of the bazzite-deck-kde image, with the stock Bazzite
 kernel replaced by a custom-built kernel carrying AMD's official
 HDMI 2.1 FRL V6 series from the amd-gfx mailing list.
